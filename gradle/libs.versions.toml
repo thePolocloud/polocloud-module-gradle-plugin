@@ -3,7 +3,7 @@ nexus-publish = "2.0.0"
 shadow = "9.3.1"
 
 # libraries
-gson = "2.13.2"
+gson = "2.14.0"
 
 [libraries]
 gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
